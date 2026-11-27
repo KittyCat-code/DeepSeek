@@ -1,0 +1,2 @@
+# DeepSeek
+deepseek mod repositories
